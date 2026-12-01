@@ -51,18 +51,23 @@ This repository documents the data preparation, DAX modeling, performance optimi
 
 ---
 
-## Key Findings *(Populate Prior to Final Publishing)*
+## Key Findings 
 
-* **Health & Care:** `[Insert top diagnosis / care-seeking takeaway and exact weighted %]`
-* **Habits & Mental Health:** `[Insert top household mental health symptom (CV11) and time-at-home (CV13) takeaway with exact figures]`
-* **Employment (`CV6`):** `[Insert key transition flow and net shift in full-time / layoff / unemployment share]`
-* **Health Insurance (`CV8`):** `[Insert key shift in coverage source and highest-churn pre-pandemic insurance group]`
-* **Financial Assistance (`CV9`):** `[Insert share receiving CARES Act checks, unemployment/enhanced benefits, and None of the above]`
+Only one-third of respondents who took the initial vaccine (79%)  followed it up with a booster.
+Vaccine uptake among children was significantly lower than adults, including where parents have had the vaccine themselves.
+The majority of those diagnosed with Covid decided not to seek medical help for their condition.
+
+Most respondents (78%) did not incorporate any changes to their daily routine.
+The most common out-of-home protective measure was to wash/sanitise hands frequently.
+Feeling nervous or anxious was the most prevalent mental health condition.
+
+The majority of respondents in this wave were self-employed and the pandemic did not significantly alter their professional status.
+44% availed of financial assistance from the government through the CARE Act stimulus check.
 
 ---
 
 ## Repository Contents
 
 * `README.md` — Project documentation, data model structure, and visual design notes.
-* `Executive_Summary.docx` — One-page executive overview of methodology, report structure, and key findings placeholders.
-* `Summary_of_Findings_Slide.md` — Slide layout and talking-point template for presenting results.
+* `US Covid Response Survey.pbix` — Report file with 3 pages of visualisations - Vaccine Status, Health Status, Economic Status.
+* `Screenshots.jpg` — Snapshot previews of the report pages in jpeg format.
